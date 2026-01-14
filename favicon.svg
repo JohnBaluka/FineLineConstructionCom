@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="favGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2c5f8d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3498db;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="32" height="32" rx="4" fill="url(#favGradient)"/>
+  
+  <!-- House Roof -->
+  <path d="M 16 6 L 26 13 L 24 13 L 16 8 L 8 13 L 6 13 Z" fill="#e67e22"/>
+  
+  <!-- House Body -->
+  <rect x="10" y="13" width="12" height="13" fill="#ffffff"/>
+  
+  <!-- Fine Lines Detail -->
+  <line x1="11" y1="16" x2="21" y2="16" stroke="#2c5f8d" stroke-width="0.8"/>
+  <line x1="11" y1="19" x2="21" y2="19" stroke="#2c5f8d" stroke-width="0.8"/>
+  <line x1="11" y1="22" x2="21" y2="22" stroke="#2c5f8d" stroke-width="0.8"/>
+  
+  <!-- Door -->
+  <rect x="14" y="19" width="4" height="7" fill="#e67e22"/>
+</svg>

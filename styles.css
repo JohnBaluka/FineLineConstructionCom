@@ -6,10 +6,10 @@
 }
 
 :root {
-    --primary-color: #2c5f8d;
-    --primary-dark: #1a4469;
-    --secondary-color: #e67e22;
-    --accent-color: #3498db;
+    --primary-color: #1a1a1a;
+    --primary-dark: #000000;
+    --secondary-color: #d4af37;
+    --accent-color: #ffd700;
     --text-dark: #2c3e50;
     --text-light: #7f8c8d;
     --bg-light: #f8f9fa;
@@ -103,7 +103,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .btn-schedule:hover {
-    background: #d35400;
+    background: #b8941f;
     transform: translateY(-2px);
     box-shadow: var(--shadow);
 }
@@ -133,7 +133,7 @@ h1, h2, h3, h4, h5, h6 {
     display: flex;
     align-items: center;
     background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
-    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/></pattern></defs><rect width="1200" height="600" fill="%232c5f8d"/><rect width="1200" height="600" fill="url(%23grid)"/></svg>');
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(212,175,55,0.1)" stroke-width="1"/></pattern></defs><rect width="1200" height="600" fill="%231a1a1a"/><rect width="1200" height="600" fill="url(%23grid)"/></svg>');
     background-size: cover;
     background-position: center;
     margin-top: 76px;
@@ -146,7 +146,7 @@ h1, h2, h3, h4, h5, h6 {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, rgba(26, 68, 105, 0.9) 0%, rgba(44, 95, 141, 0.8) 100%);
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.9) 0%, rgba(26, 26, 26, 0.8) 100%);
 }
 
 .hero-content {
@@ -199,9 +199,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .btn-primary:hover {
-    background: #d35400;
+    background: #b8941f;
     transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(230, 126, 34, 0.4);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
 }
 
 .btn-secondary {
@@ -219,7 +219,7 @@ h1, h2, h3, h4, h5, h6 {
 /* Services Section */
 .services {
     padding: 6rem 0;
-    background: var(--white);
+    background: #d0d0d0;
 }
 
 .section-header {
@@ -287,7 +287,7 @@ h1, h2, h3, h4, h5, h6 {
 /* Products Section */
 .products {
     padding: 6rem 0;
-    background: var(--bg-light);
+    background: #e8e8e8;
 }
 
 .products-wrapper {
@@ -349,32 +349,34 @@ h1, h2, h3, h4, h5, h6 {
 /* Contact Section */
 .contact {
     padding: 6rem 0;
-    background: var(--white);
+    background: #f8f8f8;
 }
 
 .contact-wrapper {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 4rem;
-    align-items: start;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
 }
 
 .contact-info h2 {
     font-size: 2.5rem;
     color: var(--primary-color);
     margin-bottom: 1rem;
+    text-align: center;
 }
 
 .contact-info p {
     color: var(--text-light);
     font-size: 1.1rem;
-    margin-bottom: 2.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
 }
 
 .contact-details {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
+    margin-bottom: 3rem;
 }
 
 .contact-item {
@@ -382,14 +384,50 @@ h1, h2, h3, h4, h5, h6 {
     align-items: flex-start;
     gap: 1.5rem;
     padding: 1.5rem;
-    background: var(--bg-light);
+    background: var(--white);
     border-radius: 8px;
+    border-left: 4px solid var(--secondary-color);
     transition: all 0.3s ease;
 }
 
 .contact-item:hover {
     box-shadow: var(--shadow);
-    transform: translateX(5px);
+    transform: translateY(-5px);
+}
+
+.contact-item.highlight {
+    grid-column: 1 / -1;
+    background: var(--white);
+    border-left: 4px solid var(--secondary-color);
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.contact-item.highlight strong {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+
+.contact-item.highlight a {
+    color: var(--text-dark);
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.contact-item.highlight a:hover {
+    color: var(--secondary-color);
+}
+
+.contact-item.highlight svg {
+    stroke: var(--secondary-color);
+    width: 24px;
+    height: 24px;
+}
+
+.contact-item.highlight:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(212, 175, 55, 0.3);
 }
 
 .contact-item svg {
@@ -417,10 +455,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .schedule-section {
-    background: var(--bg-light);
+    background: var(--white);
     padding: 2.5rem;
     border-radius: 10px;
     box-shadow: var(--shadow);
+    border-left: 4px solid var(--secondary-color);
 }
 
 .schedule-section h3 {
@@ -541,9 +580,8 @@ h1, h2, h3, h4, h5, h6 {
         grid-template-columns: 1fr;
     }
 
-    .contact-wrapper {
+    .contact-details {
         grid-template-columns: 1fr;
-        gap: 3rem;
     }
 
     .footer-content {
